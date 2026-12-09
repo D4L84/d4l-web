@@ -1,0 +1,142 @@
+<svg viewBox="0 -260 1600 1160" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" >
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e2747"/>
+      <stop offset=".45" stop-color="#6b5b95"/>
+      <stop offset=".75" stop-color="#e8a87c"/>
+      <stop offset="1" stop-color="#f6d6a8"/>
+    </linearGradient>
+    <radialGradient id="brillo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff1c9" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffd89b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Casa tipo -->
+    <symbol id="casa" viewBox="-10 -46 100 106" overflow="visible">
+      <rect x="0" y="0" width="80" height="60" fill="#d9c4a0"/>
+      <rect x="0" y="0" width="80" height="60" fill="#000" opacity=".06"/>
+      <polygon points="-9,2 40,-44 89,2" fill="#8b3a2b"/>
+      <polygon points="40,-44 89,2 80,2 40,-36" fill="#000" opacity=".15"/>
+      <rect x="12" y="14" width="14" height="16" fill="#ffcf6e"/>
+      <rect x="54" y="14" width="14" height="16" fill="#ffcf6e"/>
+      <path d="M33 60 V40 a7 7 0 0 1 14 0 V60 Z" fill="#5a3b26"/>
+    </symbol>
+
+    <!-- Almenas -->
+    <pattern id="almenas" width="24" height="14" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="13" height="14" fill="#9c8e78"/>
+    </pattern>
+  </defs>
+
+  <!-- Cielo y sol -->
+  <rect y="-260" width="1600" height="1160" fill="url(#cielo)"/>
+  <circle cx="1180" cy="560" r="230" fill="url(#brillo)"/>
+  <circle cx="1180" cy="560" r="70" fill="#ffe2a8"/>
+
+  <!-- Estrellas -->
+  <g fill="#fff8ec">
+    <circle cx="240" cy="-180" r="1.4"/><circle cx="600" cy="-220" r="1.1"/><circle cx="980" cy="-150" r="1.6"/><circle cx="1350" cy="-200" r="1.2"/><circle cx="80" cy="-90" r="1"/><circle cx="1540" cy="-60" r="1.3"/><circle cx="830" cy="-40" r="1"/>
+    <circle cx="120" cy="60" r="1.6"/><circle cx="310" cy="120" r="1.2"/>
+    <circle cx="520" cy="40" r="1.4"/><circle cx="760" cy="90" r="1"/>
+    <circle cx="1010" cy="50" r="1.5"/><circle cx="1290" cy="110" r="1.1"/>
+    <circle cx="1480" cy="70" r="1.6"/><circle cx="1400" cy="180" r="1"/>
+    <circle cx="200" cy="200" r="1"/><circle cx="660" cy="170" r="1.2"/>
+  </g>
+
+  <!-- Montañas lejanas -->
+  <path d="M0 560 L180 450 L330 520 L520 400 L700 500 L880 420 L1060 510 L1260 430 L1440 500 L1600 440 L1600 900 L0 900 Z"
+        fill="#7b6d8d" opacity=".7"/>
+
+  <!-- Colinas medias -->
+  <path d="M0 640 C200 580 360 600 520 620 C700 640 860 600 1040 610 C1240 620 1420 590 1600 610 L1600 900 L0 900 Z"
+        fill="#5e7a5a"/>
+
+  <!-- Colina del castillo -->
+  <path d="M180 660 C300 520 420 470 520 470 C640 470 760 540 880 660 Z" fill="#4f6b4c"/>
+
+  <!-- Castillo -->
+  <g>
+    <rect x="380" y="380" width="260" height="100" fill="#a89a85"/>
+    <rect x="380" y="366" width="260" height="14" fill="url(#almenas)"/>
+    <!-- torres laterales -->
+    <rect x="352" y="320" width="56" height="160" fill="#b3a58f"/>
+    <rect x="352" y="306" width="56" height="14" fill="url(#almenas)"/>
+    <rect x="612" y="320" width="56" height="160" fill="#b3a58f"/>
+    <rect x="612" y="306" width="56" height="14" fill="url(#almenas)"/>
+    <!-- torre del homenaje -->
+    <rect x="470" y="270" width="80" height="120" fill="#bfb19a"/>
+    <rect x="470" y="256" width="80" height="14" fill="url(#almenas)"/>
+    <line x1="510" y1="256" x2="510" y2="200" stroke="#3b2f2a" stroke-width="3"/>
+    <path d="M510 202 L548 214 L510 226 Z" fill="#8b3a2b"/>
+    <!-- vanos -->
+    <rect x="374" y="360" width="10" height="22" fill="#3b2f2a"/>
+    <rect x="634" y="360" width="10" height="22" fill="#3b2f2a"/>
+    <rect x="500" y="300" width="20" height="30" rx="10" fill="#ffcf6e"/>
+    <path d="M490 480 V440 a20 20 0 0 1 40 0 V480 Z" fill="#3b2f2a"/>
+  </g>
+
+  <!-- Camino -->
+  <path d="M510 480 C560 560 640 600 760 660 C900 730 980 800 1020 900 L900 900 C860 810 780 740 680 690 C580 640 520 570 500 480 Z"
+        fill="#c2a878" opacity=".85"/>
+
+  <!-- Iglesia -->
+  <g>
+    <rect x="1040" y="560" width="120" height="110" fill="#cdb894"/>
+    <polygon points="1030,562 1100,510 1170,562" fill="#7a3326"/>
+    <rect x="1150" y="470" width="50" height="200" fill="#d6c29e"/>
+    <polygon points="1144,472 1175,390 1206,472" fill="#7a3326"/>
+    <line x1="1175" y1="392" x2="1175" y2="360" stroke="#3b2f2a" stroke-width="3"/>
+    <line x1="1163" y1="372" x2="1187" y2="372" stroke="#3b2f2a" stroke-width="3"/>
+    <circle cx="1175" cy="510" r="10" fill="#ffcf6e"/>
+    <path d="M1085 670 V630 a15 15 0 0 1 30 0 V670 Z" fill="#5a3b26"/>
+  </g>
+
+  <!-- Casas del pueblo (fila trasera) -->
+  <use href="#casa" x="760" y="560" width="90" height="95"/>
+  <use href="#casa" x="850" y="575" width="80" height="85"/>
+  <use href="#casa" x="935" y="560" width="95" height="100"/>
+  <use href="#casa" x="1215" y="570" width="85" height="90"/>
+  <use href="#casa" x="1300" y="555" width="100" height="105"/>
+  <use href="#casa" x="1405" y="575" width="80" height="85"/>
+
+  <!-- Muralla del pueblo -->
+  <rect x="700" y="660" width="900" height="60" fill="#9c8e78"/>
+  <rect x="700" y="646" width="900" height="14" fill="url(#almenas)"/>
+  <rect x="980" y="610" width="70" height="110" fill="#a89a85"/>
+  <rect x="980" y="596" width="70" height="14" fill="url(#almenas)"/>
+  <path d="M995 720 V685 a20 20 0 0 1 40 0 V720 Z" fill="#3b2f2a"/>
+
+  <!-- Casas (fila delantera, fuera de la muralla) -->
+  <use href="#casa" x="120" y="660" width="110" height="115"/>
+  <use href="#casa" x="240" y="680" width="95" height="100"/>
+  <use href="#casa" x="1240" y="700" width="115" height="120"/>
+
+  <!-- Primer plano -->
+  <path d="M0 760 C220 720 420 740 640 760 C880 780 1120 740 1360 750 C1460 755 1540 760 1600 770 L1600 900 L0 900 Z"
+        fill="#3e5a3a"/>
+
+  <!-- Árboles -->
+  <g fill="#2c4430">
+    <ellipse cx="70" cy="720" rx="18" ry="60"/>
+    <ellipse cx="110" cy="735" rx="14" ry="46"/>
+    <ellipse cx="660" cy="720" rx="16" ry="54"/>
+    <ellipse cx="700" cy="730" rx="13" ry="42"/>
+    <ellipse cx="1520" cy="715" rx="18" ry="62"/>
+    <ellipse cx="1560" cy="730" rx="14" ry="48"/>
+    <circle cx="380" cy="760" r="34"/>
+    <circle cx="410" cy="750" r="28"/>
+    <circle cx="1440" cy="780" r="30"/>
+  </g>
+  <g fill="#3b2f2a">
+    <rect x="68" y="770" width="4" height="20"/>
+    <rect x="658" y="768" width="4" height="20"/>
+    <rect x="1518" y="770" width="4" height="20"/>
+  </g>
+
+  <!-- Pájaros -->
+  <g fill="none" stroke="#2b2440" stroke-width="2.5" stroke-linecap="round">
+    <path d="M820 300 q10 -10 20 0 q10 -10 20 0"/>
+    <path d="M870 330 q8 -8 16 0 q8 -8 16 0"/>
+    <path d="M780 340 q7 -7 14 0 q7 -7 14 0"/>
+  </g>
+</svg>
